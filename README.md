@@ -1,4 +1,5 @@
 # EchoMark — Sound-Based Classroom Attendance
+[Live Demo](https://echomark-six.vercel.app)
 
 EchoMark is a hackathon web application that lets teachers take classroom attendance using short acoustic chimes powered by **[ggwave](https://github.com/ggerganov/ggwave)** (WebAssembly) and the **Web Audio API**.
 
